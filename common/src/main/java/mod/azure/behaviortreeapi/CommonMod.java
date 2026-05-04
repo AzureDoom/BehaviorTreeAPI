@@ -26,6 +26,6 @@ public class CommonMod {
     );
 
     public static final ResourceLocation modResource(String name) {
-        return ResourceLocation.fromNamespaceAndPath(MOD_ID, name);
+        return new ResourceLocation(MOD_ID, name);
     }
 }
